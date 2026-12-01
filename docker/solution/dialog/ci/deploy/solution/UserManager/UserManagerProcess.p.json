@@ -74,7 +74,7 @@
       "type" : "Script",
       "config" : {
         "output" : {
-          "code" : "out.showDescription = Boolean.valueOf(ivy.var.ENABLE_USER_DESCRIPTION);"
+          "code" : "out.showDescription = Boolean.valueOf(ivy.var.SHOW_USER_DESCRIPTION);"
         }
       },
       "visual" : {
