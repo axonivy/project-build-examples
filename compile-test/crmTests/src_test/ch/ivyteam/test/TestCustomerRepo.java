@@ -14,8 +14,8 @@ class TestCustomerRepo {
 
   @Test
   void findCustomerByZip(AppFixture fixture) {
-	fixture.config("Databases.exampleDb.Url", "jdbc:hsqldb:mem:acmeCRM");
-	fixture.config("Databases.exampleDb.Driver", "org.hsqldb.jdbc.JDBCDriver");
+	fixture.config("Databases.exampleDb.Url", "jdbc:h2:mem:acmeCRM;DB_CLOSE_DELAY=-1");
+	fixture.config("Databases.exampleDb.Driver", "org.h2.Driver");
 	fixture.config("Databases.exampleDb.Username", "");
 
 	CustomerRepo.persist(newCustomer("Caty", "6300"));
